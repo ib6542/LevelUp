@@ -1,0 +1,6 @@
+/* Versioned app shell, no personal records or report files in service-worker cache. */
+const PREFIX='levelup-shell-'+self.registration.scope+'-';const CACHE=PREFIX+'v1.3.0';const APP='./index.html';
+const SHELL=['./','./index.html','./manifest.webmanifest','./icon-192.png','./icon-512.png','./icon-maskable.png','./apple-touch-icon.png','./favicon.png'];
+self.addEventListener('install',event=>event.waitUntil(caches.open(CACHE).then(c=>c.addAll(SHELL)).then(()=>self.skipWaiting())));
+self.addEventListener('activate',event=>event.waitUntil(caches.keys().then(keys=>Promise.all(keys.filter(k=>k.startsWith(PREFIX)&&k!==CACHE).map(k=>caches.delete(k)))).then(()=>self.clients.claim())));
+self.addEventListener('fetch',event=>{const req=event.request,url=new URL(req.url);if(req.method!=='GET'||!url.href.startsWith(self.registration.scope))return;if(req.mode==='navigate'){event.respondWith(fetch(req).then(response=>{if(response.ok&&response.type==='basic')caches.open(CACHE).then(c=>c.put(APP,response.clone()));return response}).catch(()=>caches.match(APP).then(x=>x||Response.error())));return}const valid=SHELL.some(p=>new URL(p,self.registration.scope).href===url.href);if(valid)event.respondWith(caches.match(req).then(x=>x||fetch(req)))});

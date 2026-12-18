@@ -1,0 +1,23 @@
+# LevelUp v1.3
+Local-first productivity and research management PWA. Start with a clean workspace.
+
+## Publish with GitHub Pages
+1. Create a new repository (e.g. levelup). Upload all files in this directory to the repository root, including .nojekyll, or git push them to main.
+2. Open Settings > Pages, select Deploy from a branch, main and / (root), then Save.
+3. Open the Pages URL shown in Settings > Pages after deployment finishes.
+4. iPhone: open the URL in Safari, use Share > Add to Home Screen. Android/desktop: use Install app / Add to Home screen when offered.
+
+All code/assets are self-contained; no backend or external libraries are downloaded. Offline app shell is cached on first successful HTTPS visit. User data and file attachments remain in browser storage. Do not commit any private backups to GitHub. Import your previous data via Reports > Restore backup. Export backups regularly; each device/browser has independent storage.
+
+The first-launch orientation is shown once. Open Help & install at any time. Word reports are editable; PDF reports are raster-rendered. Supported native share may require a fresh user gesture; download and attach manually if unavailable. No automatically scheduled notifications or cloud synchronization.
+
+When releasing an update, change the version in sw.js to invalidate the old app-shell cache; do not change the localStorage or IndexedDB identifiers.
+
+## Year in Review
+Open Reports > Year in Review to generate annual slides from dated task completions, linked meetings and notebook entries. Customize the year, title, theme, scope, slides, selected highlights and reflection. Export landscape PDF slides. Data not recorded in LevelUp is not inferred; unlinked notes/meetings are excluded from totals. No private check-ins are used. The PDF is raster-rendered; editable PowerPoint export is not yet included.
+
+## Deadline planning
+Task deadline and scheduled work date are separate. A task can suggest the first weekday before or on its deadline with room under a three-task daily limit. For a project, open its overview and choose Plan my work. Optionally start from an editable step template, include existing unscheduled tasks, pick a start date, a buffer and an open-task daily capacity, preview and apply the proposed dates. Existing scheduled tasks stay unchanged. Overflow stays unscheduled; waiting-for-student tasks are excluded. Capacity is a task count, not an estimate of hours. Suggestions are local fixed rules and templates, not an AI service.
+
+## App identity
+The approved neon rising-arrow artwork is used for the standard installation icons, a padded maskable Android icon, Apple touch icon, browser favicon, app header, welcome guide and Year in Review. The underlying app features and local data identifiers are unchanged.
