@@ -1,4 +1,4 @@
-# LevelUp v1.6
+# LevelUp v1.7
 Local-first productivity and research management PWA. Start with a clean workspace.
 
 ## Publish with GitHub Pages
@@ -27,3 +27,6 @@ Today combines scheduled tasks, overdue tasks/deadlines and manually selected ta
 
 ## V1.6 themes
 Neon Galaxy and Electric Bloom are available from Appearance (desktop sidebar or mobile More). Local preference is remembered; legacy Aurora is mapped to Electric Bloom and Pastel Pop to Neon Galaxy. The artwork is included in the offline cache. All task data and focus behavior are unchanged. The daily ring counts today’s recorded completions versus those completions plus currently open personal-responsibility focus tasks. Mobile More keeps Notebook, Reports, transfers and settings accessible.
+
+## V1.7: weekly calendar on Today
+The V1.6 Home Screen appearance and Today/Coming Up controls remain. A compact Sunday-to-Saturday current-week calendar is now at the bottom of Home, with color-coded scheduled tasks, meetings and deadlines. Tap a day to expand its agenda, or Expand to see the week. Full calendar (day/week/month) remains accessible inside the expanded calendar. The five full-mode tabs are Today, Lists, Projects, Notebook and Reports; Settings is a gear. Existing data is unchanged.
