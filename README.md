@@ -1,4 +1,4 @@
-# LevelUp v1.3
+# LevelUp v1.6
 Local-first productivity and research management PWA. Start with a clean workspace.
 
 ## Publish with GitHub Pages
@@ -21,3 +21,9 @@ Task deadline and scheduled work date are separate. A task can suggest the first
 
 ## App identity
 The approved neon rising-arrow artwork is used for the standard installation icons, a padded maskable Android icon, Apple touch icon, browser favicon, app header, welcome guide and Year in Review. The underlying app features and local data identifiers are unchanged.
+
+## V1.5: Today and Coming Up
+Today combines scheduled tasks, overdue tasks/deadlines and manually selected tasks. Choose any open task using the focus picker; its original schedule and deadline stay unchanged. Unfinished tasks remain until marked complete. Coming Up is a separate home tab showing tomorrow through seven days from today. The full calendar remains available. Completed tasks continue to use the existing accomplishment history.
+
+## V1.6 themes
+Neon Galaxy and Electric Bloom are available from Appearance (desktop sidebar or mobile More). Local preference is remembered; legacy Aurora is mapped to Electric Bloom and Pastel Pop to Neon Galaxy. The artwork is included in the offline cache. All task data and focus behavior are unchanged. The daily ring counts today’s recorded completions versus those completions plus currently open personal-responsibility focus tasks. Mobile More keeps Notebook, Reports, transfers and settings accessible.
