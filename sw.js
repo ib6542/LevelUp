@@ -1,5 +1,5 @@
 /* Versioned app shell, no personal records or report files in service-worker cache. */
-const PREFIX='levelup-shell-'+self.registration.scope+'-';const CACHE=PREFIX+'v2.0.0';const APP='./index.html';
+const PREFIX='levelup-shell-'+self.registration.scope+'-';const CACHE=PREFIX+'v2.0.1';const APP='./index.html';
 const SHELL=['./','./index.html','./manifest.webmanifest','./icon-192.png','./icon-512.png','./icon-maskable.png','./apple-touch-icon.png','./favicon.png','./galaxy-hero.webp','./bloom-hero.webp'];
 self.addEventListener('install',event=>event.waitUntil(caches.open(CACHE).then(c=>c.addAll(SHELL)).then(()=>self.skipWaiting())));
 self.addEventListener('activate',event=>event.waitUntil(caches.keys().then(keys=>Promise.all(keys.filter(k=>k.startsWith(PREFIX)&&k!==CACHE).map(k=>caches.delete(k)))).then(()=>self.clients.claim())));

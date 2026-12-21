@@ -68,3 +68,6 @@ Tap a task’s edit menu → Images & files → Add images / files → Save task
 
 ### Verification status
 Automated regression checks passed for V1.9 features and V2.0’s simulated Outlook data: deduplication, separate accounts, recurring project assignment, private title redaction, completed-task preservation, cancellation handling and report selection. The PDF renderer was exercised with a sample image and its appendix visually inspected. Real Microsoft authentication, live VUMC policy/consent, browser IndexedDB uploads and installed iPhone behavior still require device testing; a local Chromium launch was unavailable. No credentials or patient information are included in this package.
+
+## V2.0.1: Settings accessibility hotfix
+Restores a 44-pixel Settings button in the Today hero (top right) and keeps the Settings button on the other tabs. Fixes the Settings popup by giving its options a separate in-flow layout rather than the old absolute-positioned navigation styling. The Settings footer shows LevelUp 2.0.1 to confirm the update. All V2.0 features, data keys, attachments, and calendar configuration are unchanged. The app-shell cache version is bumped so the updated files can replace the old cached shell. No data migration is necessary. The update still requires real-device verification.
